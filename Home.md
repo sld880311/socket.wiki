@@ -1,0 +1,3 @@
+Welcome to the socket wiki!
+使用原生java实现socket的长短连接，可以参考使用
+本项目融合了服务端和客户端可以拆分成两个项目
